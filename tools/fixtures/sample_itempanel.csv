@@ -1,0 +1,14 @@
+Item Name,Item ID,Item meta,Has NBT,Display Name
+minecraft:gravel,13,0,false,沙砾
+BiomesOPlenty:logs4,954,3,false,桃花心木原木
+BiomesOPlenty:logs4,954,0,false,狱火原木
+questbook:ItemQuestBook,6286,0,false,任务书
+gregtech:gt.metaitem.01,7685,11032,false,铁锭
+gregtech:gt.metaitem.01,7685,11305,false,钢锭
+gregtech:gt.blockmachines,3080,101,false,青铜蒸汽高炉
+gregtech:gt.blockmachines,3080,106,false,青铜蒸汽研磨机
+mod:comma_item,5000,0,false,"电池, 16V ""高能"""
+mod:cell,5001,0,false,空单元
+mod:cell,5001,0,true,水单元
+mod:cell,5001,0,true,硫酸单元
+mod:crystal,5002,0,true,能量水晶

@@ -1,0 +1,11 @@
+{
+  "name": "gtnh-companion",
+  "displayName": "GTNH Companion",
+  "description": "GTNH 2.9.3 (Minecraft 1.7.10) teammate tools over MCC's local 127.0.0.1 bridge: inventory, chests, auto-door navigation, BetterQuesting Chinese quest progress, and persistent SQLite/Markdown memory.",
+  "version": "0.1.0",
+  "suggestedPrompts": [
+    "上线待命，检查当前状态、背包和任务书进度，然后开始监听游戏公屏聊天",
+    "去看看附近箱子里有什么，记住当前位置叫 Home",
+    "查一下我们任务书现在解锁了哪些任务，下一步缺什么材料"
+  ]
+}
